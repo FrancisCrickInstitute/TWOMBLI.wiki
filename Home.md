@@ -1,6 +1,6 @@
 # Installing TWOMBLI:
 
-Please install TWOMBLI using the provided update site (see: https://imagej.net/update-sites/following) for more information. 
+Please install TWOMBLI using the provided update site (see: https://imagej.net/update-sites/following for more information). 
 
 # Using TWOMBLI:
 
